@@ -52,7 +52,7 @@ pick f67e368 gdb: testsuite: Add or1k l.nop inscruction
 pick 044bcb8 gdb: or1k: Update calling conventions to help pass tests
 pick 5ea2682 or1k: Fix whitespace issues and a typo
 pick 72da94c sim: remove or1ksim as we have a gdb native cgen sim now
-pick 7db7d93 sim: Remove or1ksim in top level config as or1ksim is gone now
+pick 7db7d93 sim: Remove or1ksim in top level config as or1ksim is gone now  # fix do not combine .travis and code
 pick 46ccff1 or1k: sim: add additional stubs for linux build
 ```
 
