@@ -1,7 +1,7 @@
 
 ## Changes for upstream
 
-```
+```bash
 pick 74b9efb gdb: add or1k and or1knd target support
 pick 2ab6b18 or1k-tdec: Add a check for NULL ptr in or1k_skip_prologue
 pick 0d52eea or1k-tdep.c: Add or1k_push_dummy_code an use it.
@@ -58,7 +58,7 @@ pick 46ccff1 or1k: sim: add additional stubs for linux build
 
 ## Travis specific
 
-```
+```bash
 pick 318c08e Add travis file for CI
 pick 77ea44e Travis: Build and install
 pick ff42b3d Add README.md
