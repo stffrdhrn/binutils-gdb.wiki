@@ -25,7 +25,7 @@ pick de297cc or1k: sim: allow suffix on generated arch.[ch] and cpuall.h
 pick e3f9463 or1k: add or1k target to sim
 pick 73b6c61 or1k: sim: handle NOP_NOP, NOP_REPORT; add default handler for other NOPS
 pick 3c72fec or1k: add sim/or1k/ChangeLog, covering last 2 commits
-pick 225bd08 or1k: add NOP_EXIT_SILENT; make simulator print exit code for NOP_EXIT; make newlib's exit us
+pick 225bd08 or1k: add NOP_EXIT_SILENT; make simulator print exit code for NOP_EXIT; make newlys exit us
 pick a553a79 or1k: fix branching and exceptions in sim
 pick 9da1710 or1k: fix typo keeping sim testsuite from running for or1k
 pick e2eec2d or1k: regenerate configure files in sim/
