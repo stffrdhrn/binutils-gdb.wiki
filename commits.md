@@ -36,10 +36,10 @@ pick b57d042 or1k: add testsuite for or1k sim
 pick c4dff26 or1k: rename all ChangeLog-OR1K files to ChangeLog.or1k
 pick 2b05bb3 or1k: sim/or1k/sim-if.c: fix segfault when run without arguments
 pick d547ffb sim: Add or1ksim support
-pick 3097df4 sim/or1ksim: (sim_complete_command): Make char arguments const.
-pick cbd2bb8 or1ksim: Regenerate autoconf files
-pick 3dbbe35 or1ksim: Migrate to the nrun common framework
-pick e2ea014 or1ksim: Fix issue with disable-sim still linking or1ksim
+# pick 3097df4 sim/or1ksim: (sim_complete_command): Make char arguments const. # Or1ksim removed see below
+# pick cbd2bb8 or1ksim: Regenerate autoconf files
+# pick 3dbbe35 or1ksim: Migrate to the nrun common framework
+# pick e2ea014 or1ksim: Fix issue with disable-sim still linking or1ksim
 pick 3819664 sim: or1k: Get or1k sim building with latest sim common
 pick d48540e sim: or1k: Regenerate cgen files
 pick 6127a29 sim: or1k: Regenerate autotool files
@@ -51,7 +51,7 @@ pick e403c45 sim: or1k: Implement fetch/store for ppc and sr
 pick f67e368 gdb: testsuite: Add or1k l.nop inscruction
 pick 044bcb8 gdb: or1k: Update calling conventions to help pass tests
 pick 5ea2682 or1k: Fix whitespace issues and a typo
-pick 72da94c sim: remove or1ksim as we have a gdb native cgen sim now
+# pick 72da94c sim: remove or1ksim as we have a gdb native cgen sim now
 pick 7db7d93 sim: Remove or1ksim in top level config as or1ksim is gone now  # fix do not combine .travis and code
 pick 46ccff1 or1k: sim: add additional stubs for linux build
 ```
@@ -65,4 +65,14 @@ pick ff42b3d Add README.md
 pick 6b3c164 Fix travis badge branch in README.md
 pick 488cfa8 travis: update continuous build to build sim/or1k
 pick 7c9a75a travis: Doesnt need guile, also make config more clear
+```
+
+## Old or1ksim (obsolete)
+
+```bash
+pick 3097df4 sim/or1ksim: (sim_complete_command): Make char arguments const.
+pick cbd2bb8 or1ksim: Regenerate autoconf files
+pick 3dbbe35 or1ksim: Migrate to the nrun common framework
+pick e2ea014 or1ksim: Fix issue with disable-sim still linking or1ksim
+pick 72da94c sim: remove or1ksim as we have a gdb native cgen sim now
 ```
