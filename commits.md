@@ -1,6 +1,9 @@
 
 ## Changes for upstream
 
+Currently tracking on branch `or1k-upstream`
+https://github.com/stffrdhrn/binutils-gdb/tree/or1k-upstream
+
 ```bash
 pick 74b9efb gdb: add or1k and or1knd target support
 pick 2ab6b18 or1k-tdec: Add a check for NULL ptr in or1k_skip_prologue
