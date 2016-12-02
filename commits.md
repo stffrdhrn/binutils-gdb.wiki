@@ -36,7 +36,7 @@ pick 98a60c5 or1k: remove erroneous warning message in sim/or1k/or1k.c
 pick 748c4cb or1k: fix fl1 in sim
 pick 1d90b60 or1k: regenerate sim files
 pick b57d042 or1k: add testsuite for or1k sim
-pick c4dff26 or1k: rename all ChangeLog-OR1K files to ChangeLog.or1k
+# pick c4dff26 or1k: rename all ChangeLog-OR1K files to ChangeLog.or1k  # changelogs moved into commits
 pick 2b05bb3 or1k: sim/or1k/sim-if.c: fix segfault when run without arguments
 pick d547ffb sim: Add or1ksim support
 # pick 3097df4 sim/or1ksim: (sim_complete_command): Make char arguments const. # Or1ksim removed see below
