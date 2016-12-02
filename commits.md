@@ -61,8 +61,11 @@ pick 46ccff1 or1k: sim: add additional stubs for linux build
 
 ### Responses of original patchset
 Yao Qi v1
+
  - squash
+
 Yao Qi v2
+
  1. Fix copyright message - **DONE**
  2. Demove doxygen, use fsf comments
  3. `||` in front of if statement (gnu coding standard) `if ((TYPE_CODE_STRUCT == rv_type ...`
