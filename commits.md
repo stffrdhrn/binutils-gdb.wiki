@@ -4,6 +4,32 @@
 Currently tracking on branch `or1k-upstream`
 https://github.com/stffrdhrn/binutils-gdb/tree/or1k-upstream
 
+### Responses of original patchset
+Yao Qi v1
+
+ - squash
+
+Yao Qi v2
+
+ 1. Fix copyright message - **DONE**
+ 2. Demove doxygen, use fsf comments
+ 3. `||` in front of if statement (gnu coding standard) `if ((TYPE_CODE_STRUCT == rv_type ...`  - **DONE**
+ 4. ULONGEST - one space between tmp and variable.  - **DONE**
+ 5. `if (readbuf)`, `if (writebuf)` check nulls explicitly `if (readbuf != NULL)`  - **DONE**
+ 6. Fix TODO's
+   - `TODO - fixed const!`  - **DONE** (just removed todo, value of `4` is ok)
+   - `@todo The floating point and vector registers ought to be done as pseudo-registers` (or1k_pseudo_register_read, or1k_pseudo_register_write|or1k_register_name)
+ 7. Has only one breakpoint use `typedef BP_MANIPULATION (i386_break_insn) i386_breakpoint;`
+ 8. `lookup_pointer_type` -> `builtin_type`
+ 9. `or1k_registers_info` or1k_registers_info print register contents from frame, not regcache
+ 10. `or1k_registers_info` Why is a register no in the g/G packet?
+ 11. `#if 0` removal
+ 12. `or1k_iterate_over_regset_sections` do we need? yes, grep over iterate_over_regset_sections
+ 13. `or1k_gdbarch_init` what is going on around. tdesc_find_feature, fprintf_unfiltered
+ 14. `or1k_read_spr` put special registers to g packet
+ 15. `or1k_info_spr_command` explain what we want to do with special purpose registers
+ 16. `*.h` remove unused MACROS and DEFINES
+
 ```bash
 pick 74b9efb gdb: add or1k and or1knd target support
 pick 2ab6b18 or1k-tdec: Add a check for NULL ptr in or1k_skip_prologue
@@ -59,31 +85,6 @@ pick 7db7d93 sim: Remove or1ksim in top level config as or1ksim is gone now  # f
 pick 46ccff1 or1k: sim: add additional stubs for linux build
 ```
 
-### Responses of original patchset
-Yao Qi v1
-
- - squash
-
-Yao Qi v2
-
- 1. Fix copyright message - **DONE**
- 2. Demove doxygen, use fsf comments
- 3. `||` in front of if statement (gnu coding standard) `if ((TYPE_CODE_STRUCT == rv_type ...`  - **DONE**
- 4. ULONGEST - one space between tmp and variable.  - **DONE**
- 5. `if (readbuf)`, `if (writebuf)` check nulls explicitly `if (readbuf != NULL)`  - **DONE**
- 6. Fix TODO's
-   - `TODO - fixed const!`  - **DONE** (just removed todo, value of `4` is ok)
-   - `@todo The floating point and vector registers ought to be done as pseudo-registers` (or1k_pseudo_register_read, or1k_pseudo_register_write|or1k_register_name)
- 7. Has only one breakpoint use `typedef BP_MANIPULATION (i386_break_insn) i386_breakpoint;`
- 8. `lookup_pointer_type` -> `builtin_type`
- 9. `or1k_registers_info` or1k_registers_info print register contents from frame, not regcache
- 10. `or1k_registers_info` Why is a register no in the g/G packet?
- 11. `#if 0` removal
- 12. `or1k_iterate_over_regset_sections` do we need? yes, grep over iterate_over_regset_sections
- 13. `or1k_gdbarch_init` what is going on around. tdesc_find_feature, fprintf_unfiltered
- 14. `or1k_read_spr` put special registers to g packet
- 15. `or1k_info_spr_command` explain what we want to do with special purpose registers
- 16. `*.h` remove unused MACROS and DEFINES
 
 ## Travis specific
 
