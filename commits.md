@@ -68,11 +68,11 @@ Yao Qi v2
 
  1. Fix copyright message - **DONE**
  2. Demove doxygen, use fsf comments
- 3. `||` in front of if statement (gnu coding standard) `if ((TYPE_CODE_STRUCT == rv_type ...`
- 4. ULONGEST - one space between tmp and variable.
- 5. `if (readbuf)`, `if (writebuf)` check nulls explicitly `if (readbuf != NULL)`
+ 3. `||` in front of if statement (gnu coding standard) `if ((TYPE_CODE_STRUCT == rv_type ...`  - **DONE**
+ 4. ULONGEST - one space between tmp and variable.  - **DONE**
+ 5. `if (readbuf)`, `if (writebuf)` check nulls explicitly `if (readbuf != NULL)`  - **DONE**
  6. Fix TODO's
-   - `TODO - fixed const!`
+   - `TODO - fixed const!`  - **DONE** (just removed todo, value of `4` is ok)
    - `@todo The floating point and vector registers ought to be done as pseudo-registers` (or1k_pseudo_register_read, or1k_pseudo_register_write|or1k_register_name)
  7. Has only one breakpoint use `typedef BP_MANIPULATION (i386_break_insn) i386_breakpoint;`
  8. `lookup_pointer_type` -> `builtin_type`
