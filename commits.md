@@ -11,7 +11,7 @@ Yao Qi v1
 
 Yao Qi v2
 
- 1. Fix copyright message - **DONE**
+ 1. -Fix copyright message- - **DONE**
  2. Demove doxygen, use fsf comments - **DONE**
  3. `||` in front of if statement (gnu coding standard) `if ((TYPE_CODE_STRUCT == rv_type ...`  - **DONE**
  4. ULONGEST - one space between tmp and variable.  - **DONE**
