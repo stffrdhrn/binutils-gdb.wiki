@@ -20,15 +20,15 @@ Yao Qi v2
    - `TODO - fixed const!`  - **DONE** (just removed todo, value of `4` is ok)
    - `@todo The floating point and vector registers ought to be done as pseudo-registers` (or1k_pseudo_register_read, or1k_pseudo_register_write|or1k_register_name)
  7. Has only one breakpoint use `typedef BP_MANIPULATION (i386_break_insn) i386_breakpoint;` - **DONE**
- 8. `lookup_pointer_type` -> `builtin_type`
+ 8. `lookup_pointer_type` -> `builtin_type` - **DONE**
  9. `or1k_registers_info` or1k_registers_info print register contents from frame, not regcache
  10. `or1k_registers_info` Why is a register no in the g/G packet?
- 11. `#if 0` removal
+ 11. `#if 0` removal - **DONE**
  12. `or1k_iterate_over_regset_sections` do we need? yes, grep over iterate_over_regset_sections - **DONE** (removed)
  13. `or1k_gdbarch_init` what is going on around. tdesc_find_feature, fprintf_unfiltered
  14. `or1k_read_spr` put special registers to g packet
  15. `or1k_info_spr_command` explain what we want to do with special purpose registers
- 16. `*.h` remove unused MACROS and DEFINES
+ 16. `*.h` remove unused MACROS and DEFINES - **DONE** (mostly removed many, probably more to go)
 
 ```bash
 pick 74b9efb gdb: add or1k and or1knd target support
